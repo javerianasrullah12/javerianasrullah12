@@ -1,16 +1,23 @@
-## Hi there 👋
+![My GitHub Banner](./banner.png)
+# 💜 Hello, I'm a Future Developer!
 
-<!--
-**javerianasrullah12/javerianasrullah12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Bahria College Student | 👩🏻‍💻 Aspiring Full Stack Developer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌸 About Me
+- 🎓 Student at Bahria College
+- 💻 Learning Full Stack Development
+- 💜 Passionate about coding
+- 🚀 Dream Big, Code Bigger!
+
+## 🛠️ My Skills
+- HTML
+- CSS
+- JavaScript
+
+## 🎯 My Goal
+To become a professional Full Stack Developer.
+
+## 💜 Thanks for visiting my profile!
+

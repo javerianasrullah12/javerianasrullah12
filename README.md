@@ -1,4 +1,4 @@
-![My GitHub Banner](./banner.png)
+![My GitHub Banner](./banner.jpg)
 # 💜 Hello, I'm a Future Developer!
 
 ### 🎓 Bahria College Student | 👩🏻‍💻 Aspiring Full Stack Developer
